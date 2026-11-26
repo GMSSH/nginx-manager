@@ -1,4 +1,6 @@
 # Nginx Manager
+
+**English** | [简体中文](README.cn.md)
 > Part of the **GMSSH (极目桌面) ecosystem** · Website <https://www.gm.cn> · Docs <https://doc.gm.cn> · Community <https://hub.gm.cn>
 
 A precise and efficient Nginx management tool based on Python and SimpleJRPC. It provides a robust API for installing, managing, and monitoring Nginx servers.
