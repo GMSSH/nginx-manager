@@ -1,5 +1,7 @@
 # Nginx 管理器
 
+[English](README.md) | **简体中文**
+
 基于 Python 和 SimpleJRPC 的精准高效 Nginx 管理工具。它提供了强大的 API，用于安装、管理和监控 Nginx 服务器。
 
 ## 功能特性
